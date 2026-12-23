@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/:route(about|services|membership|indiavisionarycouncil|awards|india-coaching-award|past-events|contact|privacypolicy|india-authors-award|hotelieraward2024|women-leadership-award|hotelier-award-2022|women-leadership-award-2022|blogger-content-creators-award2022|india-authors-award-2021|women-entrepreneurship)",
+      "destination": "/index.html"
+    }
+  ]
+}
